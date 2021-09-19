@@ -3,7 +3,7 @@
 [Processing Documentation](https://processing.org/reference)
 
 ## Resources and references
-### Color Conversion:
+### Color Conversion
 * [colorMode - Processing Documentation](https://processing.org/reference/colorMode_.html)
 * [Color difference - Wikipedia](https://en.wikipedia.org/wiki/Color_difference)
 * [converting color values from rgb to hsb java - Google](https://www.google.com/search?q=converting+color+values+from+rgb+to+hsb+java&rlz=1C1GCEV_enUS967US967&sxsrf=ALeKk02bQXlQ8ZikIumBikHX5JlecBQsgw%3A1629473104427&ei=UMkfYdW9GcSF9PwPtq2MsAM&oq=converting+color+values+from+rgb+to+hsb+java&gs_lcp=Cgdnd3Mtd2l6EAMyBQgAEM0CMgUIABDNAjIFCAAQzQIyBQgAEM0COgcIABBHELADOgcIIxCwAhAnOgQIIRAKSgQIQRgAULQSWPspYP0uaAJwAngAgAFaiAHyC5IBAjE5mAEAoAEByAEIwAEB&sclient=gws-wiz&ved=0ahUKEwjVpb2s9L_yAhXEAp0JHbYWAzYQ4dUDCA4&uact=5&safe=active&ssui=on)
