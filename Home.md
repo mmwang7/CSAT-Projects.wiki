@@ -1,4 +1,6 @@
-# Welcome to the Cube-Art wiki!
+# Welcome to the CSAT Projects wiki!
+
+# Cube Art
 ## Documentation
 * [Processing Documentation](https://processing.org/reference)
 * [colorMode](https://processing.org/reference/colorMode_.html)
